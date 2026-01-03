@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "openrtb": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/mcp-server/run.sh",
+      "args": [],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "req-video-001",
+  "seatbid": [
+    {
+      "bid": [
+        {
+          "id": "bid-001",
+          "impid": "imp-1",
+          "price": 8.50,
+          "adid": "creative-123",
+          "nurl": "https://dsp.example.com/win?price=${AUCTION_PRICE}",
+          "adm": "<VAST version=\"4.0\">...</VAST>",
+          "adomain": ["advertiser.com"],
+          "cid": "campaign-456",
+          "crid": "creative-789",
+          "cat": ["IAB1-1"],
+          "w": 1920,
+          "h": 1080,
+          "mtype": 2,
+          "dur": 30
+        }
+      ],
+      "seat": "dsp-seat-001"
+    }
+  ],
+  "bidid": "response-abc-123",
+  "cur": "USD"
+}

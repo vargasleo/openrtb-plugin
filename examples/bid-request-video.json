@@ -1,0 +1,55 @@
+{
+  "id": "req-video-001",
+  "imp": [
+    {
+      "id": "imp-1",
+      "video": {
+        "mimes": ["video/mp4", "video/webm"],
+        "minduration": 5,
+        "maxduration": 30,
+        "protocols": [2, 3, 5, 6],
+        "w": 1920,
+        "h": 1080,
+        "linearity": 1,
+        "placement": 1,
+        "pos": 1,
+        "api": [1, 2],
+        "companiontype": [1, 2]
+      },
+      "bidfloor": 5.0,
+      "bidfloorcur": "USD"
+    }
+  ],
+  "app": {
+    "id": "app-123",
+    "bundle": "com.example.app",
+    "name": "Example App",
+    "cat": ["IAB1"],
+    "publisher": {
+      "id": "pub-456"
+    }
+  },
+  "device": {
+    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)",
+    "ip": "203.0.113.50",
+    "geo": {
+      "country": "USA",
+      "type": 2
+    },
+    "devicetype": 4,
+    "make": "Apple",
+    "model": "iPhone",
+    "os": "iOS",
+    "osv": "17.0",
+    "ifa": "AEBE52E7-03EE-455A-B3C4-E57283966239"
+  },
+  "user": {
+    "id": "user-mobile-001"
+  },
+  "regs": {
+    "coppa": 0,
+    "gdpr": 1
+  },
+  "at": 1,
+  "tmax": 200
+}

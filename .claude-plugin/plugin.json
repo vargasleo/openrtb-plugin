@@ -1,0 +1,12 @@
+{
+  "name": "openrtb-plugin",
+  "description": "Claude Code plugin for OpenRTB 2.6 - validation, generation, and expert assistance for Real-Time Bidding protocol",
+  "version": "0.1.0",
+  "author": {
+    "name": "Leonardo",
+    "url": "https://github.com/vargasleo"
+  },
+  "repository": "https://github.com/vargasleo/openrtb-plugin",
+  "license": "MIT",
+  "keywords": ["openrtb", "adtech", "rtb", "programmatic", "bidding", "ctv"]
+}

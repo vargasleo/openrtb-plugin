@@ -1,0 +1,48 @@
+{
+  "id": "req-display-001",
+  "imp": [
+    {
+      "id": "imp-1",
+      "banner": {
+        "w": 300,
+        "h": 250,
+        "format": [
+          {"w": 300, "h": 250},
+          {"w": 320, "h": 50}
+        ],
+        "pos": 1,
+        "api": [3, 5]
+      },
+      "bidfloor": 0.5,
+      "bidfloorcur": "USD"
+    }
+  ],
+  "site": {
+    "id": "site-123",
+    "domain": "example.com",
+    "page": "https://example.com/article/123",
+    "cat": ["IAB1"],
+    "publisher": {
+      "id": "pub-456",
+      "name": "Example Publisher"
+    }
+  },
+  "device": {
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0",
+    "ip": "203.0.113.1",
+    "geo": {
+      "country": "USA",
+      "region": "CA"
+    },
+    "devicetype": 2,
+    "os": "Windows",
+    "js": 1
+  },
+  "user": {
+    "id": "user-abc-123",
+    "buyeruid": "dsp-user-xyz"
+  },
+  "at": 1,
+  "tmax": 100,
+  "cur": ["USD"]
+}

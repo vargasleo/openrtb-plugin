@@ -1,0 +1,83 @@
+{
+  "id": "req-ctv-pod-001",
+  "imp": [
+    {
+      "id": "pod-1",
+      "video": {
+        "mimes": ["video/mp4"],
+        "minduration": 15,
+        "maxduration": 30,
+        "protocols": [2, 3],
+        "w": 1920,
+        "h": 1080,
+        "linearity": 1,
+        "placement": 1,
+        "poddur": 90,
+        "podid": "pod-abc-123",
+        "podseq": 1,
+        "slotinpod": 0,
+        "mincpmpersec": 0.50,
+        "maxseq": 4
+      },
+      "bidfloor": 15.0,
+      "bidfloorcur": "USD"
+    }
+  ],
+  "app": {
+    "id": "ctv-app-001",
+    "bundle": "com.example.ctv",
+    "name": "Example CTV App",
+    "cat": ["IAB1-1"],
+    "content": {
+      "id": "content-123",
+      "title": "Example Show Episode 5",
+      "series": "Example Show",
+      "season": "1",
+      "episode": 5,
+      "genre": "Drama",
+      "cat": ["IAB1-1"],
+      "livestream": 0,
+      "len": 3600,
+      "network": {
+        "id": "network-001",
+        "name": "Example Network"
+      },
+      "channel": {
+        "id": "channel-001",
+        "name": "Example Channel"
+      }
+    },
+    "publisher": {
+      "id": "ctv-pub-001"
+    }
+  },
+  "device": {
+    "ua": "Mozilla/5.0 (Linux; Tizen 6.0)",
+    "ip": "203.0.113.100",
+    "geo": {
+      "country": "USA",
+      "region": "NY",
+      "metro": "501"
+    },
+    "devicetype": 3,
+    "make": "Samsung",
+    "model": "Smart TV",
+    "os": "Tizen",
+    "ifa": "CTV-IFA-12345",
+    "sua": {
+      "browsers": [{"brand": "Tizen Browser", "version": ["6", "0"]}],
+      "platform": {"brand": "Tizen", "version": ["6", "0"]},
+      "mobile": 0,
+      "model": "Samsung Smart TV"
+    }
+  },
+  "user": {
+    "id": "ctv-user-001"
+  },
+  "regs": {
+    "coppa": 0,
+    "gdpr": 0
+  },
+  "at": 1,
+  "tmax": 500
+}
